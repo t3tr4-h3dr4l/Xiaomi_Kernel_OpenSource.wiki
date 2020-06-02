@@ -18,9 +18,9 @@ https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-st
 TBD: Is 32bit support required under WSL for linux kernel compilation with the clang toolchain?
 
 
-    $ git clone --depth=1 https://github.com/MiCode/Xiaomi_Kernel_OpenSource.git -b perseus-p-oss perseus-p-oss
-    $ cd perseus-p-oss
-    $ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 
+    $ git clone --depth=1 https://github.com/MiCode/Xiaomi_Kernel_OpenSource.git -b violet-p-oss violet-p-oss
+    $ cd violet-p-oss
+    $ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 \
     toolchain
     $ mkdir out
     $ export ARCH=arm64
