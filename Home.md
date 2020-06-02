@@ -18,4 +18,4 @@ https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-st
 TBD: Is 32bit support required under WSL for linux kernel compilation with the clang toolchain?
 
 You must get llvm clang from qcom. link:<br>https://developer.qualcomm.com/download/sdllvm/snapdragon-llvm-compiler-android-linux64-609.tar.gz
-WSL home folder can be found at C:\Users\<USER>\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\LocalState\rootfs\home\<USER>
+WSL home folder can be found at <br>`C:\Users\<USER>\AppData\Local\Packages\CanonicalGroupLimited.UbuntuonWindows_79rhkp1fndgsc\LocalState\rootfs\home\<USER>`
