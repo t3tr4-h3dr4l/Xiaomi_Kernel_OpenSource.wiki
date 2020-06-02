@@ -2,19 +2,13 @@
 
 
 Link to the original Xiaomi wiki...
-
 https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-standalone
+I used WSL Ubuntu to compile my project. Build environment setup...
 
-
-I used WSL Ubuntu to compile my project.
-
-Build environment setup...
-
-     $ sudo dpkg --add-architecture i386
      $ sudo apt update
      $ sudo apt upgrade
      $ sudo apt-get install git ccache automake flex lzop bison \
-       gperf build-essential zip curl zlib1g-dev zlib1g-dev:i386 \
+       gperf build-essential zip curl zlib1g-dev  \
        g++-multilib  libxml2-utils bzip2 libbz2-dev \
        libbz2-1.0 libghc-bzlib-dev squashfs-tools pngcrush \
        schedtool dpkg-dev liblz4-tool make optipng maven libssl-dev \
@@ -23,3 +17,4 @@ Build environment setup...
        x11proto-core-dev libx11-dev lib32z-dev libgl1-mesa-dev xsltproc unzip 
        xsltproc unzip python3-pip`
      $ sudo pip install networkx
+TBD: Is 32bit support required under WSL for linux kernel compilation with the clang toolchain?
