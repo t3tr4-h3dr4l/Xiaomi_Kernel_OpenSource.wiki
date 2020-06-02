@@ -27,6 +27,11 @@ TBD: Is 32bit support required under WSL for linux kernel compilation with the c
     $ export SUBARCH=arm64
     $ export DTC_EXT=dtc
     $ export CROSS_COMPILE=${PWD}/toolchain/bin/aarch64-linux-android-
+
+    $ git clone --depth=1 https://github.com/MiCode/Xiaomi_Kernel_OpenSource.git -b cepheus-p-oss cepheus-p-oss
+    $ cd cepheus-p-oss
+    $ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 
+    toolchain
 You must get llvm clang from qcom link. Download to host machine and copy it to working directory:
 
 https://developer.qualcomm.com/download/sdllvm/snapdragon-llvm-compiler-android-linux64-609.tar.gz<br>
