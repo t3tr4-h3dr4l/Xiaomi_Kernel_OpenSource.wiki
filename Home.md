@@ -1,8 +1,10 @@
 ### Adding ath10k support to xioami redmi note 7 pro, branch violet-p-oss...
 
+
 Link to the original Xiaomi wiki...
 
 https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-standalone
+
 
 I used WSL Ubuntu to compile my project.
 
