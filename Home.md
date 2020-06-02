@@ -16,3 +16,5 @@ https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-st
        xsltproc unzip python3-pip`
      $ sudo pip install networkx
 TBD: Is 32bit support required under WSL for linux kernel compilation with the clang toolchain?
+
+You must get llvm clang from qcom. link:<br>https://developer.qualcomm.com/download/sdllvm/snapdragon-llvm-compiler-android-linux64-609.tar.gz
