@@ -2,8 +2,8 @@
 
 
 Link to the original Xiaomi wiki...<br>
-https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-standalone
-I used WSL Ubuntu to compile my project. Build environment setup...
+https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-standalone<br>
+I used WSL Ubuntu to compile my project.<br> Build environment setup...
 
      $ sudo apt update
      $ sudo apt upgrade
