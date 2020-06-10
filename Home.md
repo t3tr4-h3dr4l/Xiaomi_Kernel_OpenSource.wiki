@@ -21,16 +21,18 @@ I by no means am suggesting this might be the best the way to compile a kernel f
      $ sudo pip install networkx
 TBD: Is 32bit support required under WSL for linux kernel compilation with the clang toolchain?
 
-    `$ git clone https://android.googlesource.com/kernel/arm64/ -b android-amber-intel-linux-4.7-pie pie-kernel`
-    `$ cd pie-kernel`
-`or`
-    `$ git clone --depth=1 https://github.com/MiCode/Xiaomi_Kernel_OpenSource.git -b violet-p-oss violet-p-oss`
-    `$ cd violet-p-oss`
-`and`
-    `$ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 -b  pie-dev toolchain`
-    `$ mkdir out`
-    `$ export ARCH=arm64`
-    `$ export SUBARCH=arm64`
-    `$ export DTC_EXT=dtc `
-    `$ wget https://dl.google.com/android/repository/android-ndk-r21c-linux-x86_64.zip`
-    `$ unzip android-ndk-r21c-linux-x86_64.zip`
+     `$ git clone https://android.googlesource.com/kernel/arm64/ \
+     -b android-amber-intel-linux-4.7-pie   pie-kernel`
+     `$ cd pie-kernel`
+     `or`
+     `$ git clone --depth=1 https://github.com/MiCode/Xiaomi_Kernel_OpenSource.git \
+     -b violet-p-oss        violet-p-oss`
+     `$ cd violet-p-oss`
+     `and`
+     `$ git clone https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 -b  pie-dev toolchain`
+     `$ mkdir out`
+     `$ export ARCH=arm64`
+     `$ export SUBARCH=arm64`
+     `$ export DTC_EXT=dtc `
+     `$ wget https://dl.google.com/android/repository/android-ndk-r21c-linux-x86_64.zip`
+     `$ unzip android-ndk-r21c-linux-x86_64.zip`
