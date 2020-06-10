@@ -1,7 +1,7 @@
 ### Adding ath10k support to xioami redmi note 7 pro, branch violet-p-oss...
 Link to the original Xiaomi wiki...<br>
 https://github.com/MiCode/Xiaomi_Kernel_OpenSource/wiki/How-to-compile-kernel-standalone<br>
-### Build environment setup under WSL with Ubuntu...<br>
+### Build environment setup with Ubuntu Focal...<br>
 
 
 I by no means am suggesting this might be the best the way to compile a kernel for your android device, this is just how i was able or almost able to do so.
