@@ -50,3 +50,5 @@ I by no means am suggesting this might be the best the way to compile a kernel f
      $ export REAL_CC={$PWD}/android-ndk-r21c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
      $ export HOSTCC={$PWD}/android-ndk-r21c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
      $ export CC={$PWD}/android-ndk-r21c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
+
+Im fairly new to this and it seems a little advanced, so i'll just be annotating my process. At first i was thinking that building a kernel for my specific phone would be the best approach, im coming to find out that matching toolchains is a nightmare though. So ill be going just a mainstream kernel that which i know what toolchain ill be needing without guessing. Once i get a successful build ill start adapting it to my devices needs.
