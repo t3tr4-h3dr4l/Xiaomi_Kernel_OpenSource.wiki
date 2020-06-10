@@ -19,8 +19,6 @@ I by no means am suggesting this might be the best the way to compile a kernel f
        x11proto-core-dev libx11-dev lib32z-dev libgl1-mesa-dev xsltproc unzip 
        xsltproc unzip python3-pip`
      $ sudo pip install networkx
-TBD: Is 32bit support required under WSL for linux kernel compilation with the clang toolchain?
-
      `$ git clone https://android.googlesource.com/kernel/arm64/ \
      -b android-amber-intel-linux-4.7-pie   pie-kernel`
      `$ cd pie-kernel`
